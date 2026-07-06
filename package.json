@@ -1,0 +1,15 @@
+{
+  "name": "online-shopping-app",
+  "version": "1.0.0",
+  "description": "Simple online shopping app with frontend and backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["shopping", "ecommerce", "express", "frontend", "backend"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

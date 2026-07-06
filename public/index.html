@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Shopping App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div>
+      <h1>ShopEasy</h1>
+      <p>Your simple online shopping experience</p>
+    </div>
+    <button id="cartButton" class="cart-button">Cart (<span id="cart-count">0</span>)</button>
+  </header>
+
+  <main>
+    <section class="products-section">
+      <h2>Products</h2>
+      <div id="product-list" class="product-list"></div>
+    </section>
+
+    <section class="cart-section hidden" id="cartPanel">
+      <h2>Your Cart</h2>
+      <div id="cart-list"></div>
+      <div class="cart-summary">
+        <span>Total:</span>
+        <strong id="cart-total">$0.00</strong>
+      </div>
+      <div class="cart-actions">
+        <button id="checkoutButton" class="primary">Checkout</button>
+        <button id="closeCartButton" class="secondary">Close</button>
+      </div>
+      <div id="cart-message" class="message"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
